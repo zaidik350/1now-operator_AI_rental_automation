@@ -1,0 +1,18 @@
+export const SEED = [
+  { id:'B-4821', source:'App',
+    guest:{ name:'Marcus T.', initials:'MT', avatarColor:'#3b82f6', accountAge:'3 years', accountAgeDays:1095, trips:47, rating:4.9, verified:true, idVerified:true, email:'marcus.t@email.com' },
+    vehicle:{ name:'2023 Tesla Model Y', value:45000, category:'Premium EV' },
+    start:'Jun 22', end:'Jun 25', duration:3, advanceDays:5, totalPrice:387, dailyRate:129, notes:'', location:'Los Angeles, CA' },
+  { id:'B-4822', source:'Web',
+    guest:{ name:'Jamie K.', initials:'JK', avatarColor:'#f97316', accountAge:'2 weeks', accountAgeDays:14, trips:0, rating:null, verified:false, idVerified:false, email:'jamie.k@gmail.com' },
+    vehicle:{ name:'2022 BMW M3 Competition', value:72000, category:'Performance' },
+    start:'Jun 20', end:'Jun 28', duration:8, advanceDays:1, totalPrice:2240, dailyRate:280, notes:'Very early morning pickup. Cash payment preferred.', location:'Miami, FL' },
+  { id:'B-4823', source:'App',
+    guest:{ name:'Sofia R.', initials:'SR', avatarColor:'#8b5cf6', accountAge:'8 months', accountAgeDays:240, trips:12, rating:4.7, verified:true, idVerified:true, email:'sofiar@icloud.com' },
+    vehicle:{ name:'2024 Ford F-150 Raptor', value:58000, category:'Truck' },
+    start:'Jul 4', end:'Jul 7', duration:3, advanceDays:15, totalPrice:540, dailyRate:180, notes:'Moving furniture. Will have 2 additional drivers.', location:'Austin, TX' },
+  { id:'B-4824', source:'Web',
+    guest:{ name:'Derek M.', initials:'DM', avatarColor:'#ef4444', accountAge:'< 1 day', accountAgeDays:0, trips:0, rating:null, verified:false, idVerified:false, email:'drmoney99@gmail.com' },
+    vehicle:{ name:'2023 Lamborghini Huracán', value:280000, category:'Exotic' },
+    start:'Jun 19', end:'Jun 19', duration:1, advanceDays:0, totalPrice:1200, dailyRate:1200, notes:'Need tonight. Flexible on pickup.', location:'Las Vegas, NV' },
+]
